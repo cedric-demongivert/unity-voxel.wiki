@@ -2,8 +2,10 @@
 
 ## BY PHARAN
 <https://github.com/pharan/Unity-MeshSaver>
+
 Thanks to this we can save a mesh in asset format and reload it.
 We loose the voxel idea.
+
 
 
 ###  How to Install
@@ -20,6 +22,9 @@ Right click on a MeshFilter component's label or click on its gear icon to open 
 * Add a "Mesh Renderer"
 * In MeshRender/Materials select the shader (StandardSpecular - Vertex color)
 
+
+
+***
 
 
 ## VOXEL SAVER
