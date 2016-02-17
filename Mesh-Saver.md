@@ -12,6 +12,6 @@ Right click on a MeshFilter component's label or click on its gear icon to open 
 ## How to Load a saved Mesh
 * Create an empty Object
 * Add a "Mesh Filter"
-* In Unity explorer, look for your Saved Mesh and drag it to into the Mesh input of your Mesh Filter.
+* In Unity explorer, look for your Saved Mesh and drag it into the Mesh input of your Mesh Filter.
 * Add a "Mesh Renderer"
 * In MeshRender/Materials select the shader (StandardSpecular - Vertex color)
