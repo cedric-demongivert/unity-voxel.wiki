@@ -33,10 +33,29 @@ No optimisation.
 
 
 ### How to install
-Copy the file called "VoxelEditor.cs" to asset file.
+Copy the file called "VoxelSaverEditor.cs" to asset file.
 
 ### How to use it
-Right click on a VoxelMesh component's label to open up its context menu. Then select "Save VoxelMesh..."
+IN GAME MODE.
+Right click on a VoxelMesh component's label to open up its context menu. Then select "Save VoxelMesh...".
 
-### How to load a vxl file
-WIP
+
+***
+
+## VOXEL LOADER
+Load a binary file and creates a mesh.
+
+
+### How to install
+Copy the file called "VoxelLoader.cs" to asset file.
+
+### How to use it
+* Create an empty object.
+* Add a "Mesh Filter" to the object.
+* Add a "Mesh Renderer" to the object.
+* In "Mesh Renderer"/Materials select the shader (StandardSpecular - Vertex color).
+* Add the script "Map translator" to the object.
+* Drag the "Mesh Filter" componant into the "Map translator" componant.
+* On the "Map Translator" componant, right click and select "Load VoxelMesh". Then Select the binary file you want to load.
+
+
